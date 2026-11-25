@@ -1,0 +1,25 @@
+﻿<UserControl x:Class="AI_SupervisedLearning.Ressources.Controls.ReseauNeuronalControl"
+             x:Name="Root"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:AI_SupervisedLearning.Ressources.Controls"
+             mc:Ignorable="d">
+
+    <Grid Background="{Binding Background, ElementName=Root}">
+
+        <Canvas
+            x:Name="CanvasConteneur"
+            Background="Transparent"
+            SizeChanged="CanvasConteneur_SizeChanged">
+
+            <Canvas
+                x:Name="CanvasReseauNeuronal"
+                Background="Transparent"/>
+
+        </Canvas>
+        
+    </Grid>
+    
+</UserControl>

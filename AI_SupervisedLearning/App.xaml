@@ -1,0 +1,24 @@
+﻿<Application x:Class="AI_SupervisedLearning.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:AI_SupervisedLearning"
+             StartupUri="MainWindow.xaml">
+
+
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="/Ressources/Styles/NoeudStyles.xaml"/>
+                <ResourceDictionary Source="Ressources/Styles/BoutonArrondiStyles.xaml"/>
+                <ResourceDictionary Source="Ressources/Styles/SliderArrondiStyles.xaml"/>
+                <ResourceDictionary Source="Ressources/Styles/ProgressBarStyles.xaml"/>
+
+            </ResourceDictionary.MergedDictionaries>
+
+            <FontFamily x:Key="FontGoogle">
+                pack://application:,,,/AI_SupervisedLearning;component/Ressources/Font/#Material Symbols Rounded
+            </FontFamily>
+        </ResourceDictionary>
+    </Application.Resources>
+
+</Application>

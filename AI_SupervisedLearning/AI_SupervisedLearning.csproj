@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Ressources\Font\MaterialIcons-Regular.ttf" />
+    <None Remove="Ressources\Font\MaterialSymbolsRounded[FILL,GRAD,opsz,wght].ttf" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Ressources\Font\MaterialIcons-Regular.ttf">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Ressources\Font\MaterialSymbolsRounded[FILL,GRAD,opsz,wght].ttf">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+  </ItemGroup>
+
+</Project>
